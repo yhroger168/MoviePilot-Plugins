@@ -35,9 +35,9 @@ class DoubanCnTvHot(_PluginBase):
     plugin_name = "豆瓣热门剧（国产）推荐源"
     plugin_desc = "向工作流「获取媒体数据」动作注册豆瓣热门电视剧榜单，并只保留国产剧条目。"
     plugin_icon = "douban.png"
-    plugin_version = "1.1.0"
+    plugin_version = "1.1.1"
     plugin_label = "推荐"
-    plugin_author = "local"
+    plugin_author = "yhroger168"
     plugin_config_prefix = "doubancntvhot_"
     plugin_order = 100
     auth_level = 1
