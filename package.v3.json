@@ -3,13 +3,14 @@
     "name": "凤凰PT索引器",
     "description": "扩展内建索引器，补充凤凰PT（pt.521.best）站点解析配置，使站点可被新增、搜索与订阅。",
     "labels": "站点",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "icon": "phoenixpt.png",
-    "author": "local",
+    "author": "yhroger168",
     "level": 1,
     "system_version": ">=3.3.0",
     "history": {
-      "v1.0.0": "初始版本：向内建索引器注册凤凰PT站点配置"
+      "v1.0.0": "初始版本：向内建索引器注册凤凰PT站点配置",
+      "v1.0.1": "作者改为 yhroger168"
     }
   },
   "DoubanCnTvHot": {

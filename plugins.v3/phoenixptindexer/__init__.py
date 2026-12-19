@@ -13,9 +13,9 @@ class PhoenixPTIndexer(_PluginBase):
     plugin_name = "凤凰PT索引器"
     plugin_desc = "扩展内建索引器，补充凤凰PT（pt.521.best）站点解析配置，使站点可被新增、搜索与订阅。"
     plugin_icon = "phoenixpt.png"
-    plugin_version = "1.0.0"
+    plugin_version = "1.0.1"
     plugin_label = "站点"
-    plugin_author = "local"
+    plugin_author = "yhroger168"
     plugin_config_prefix = "phoenixptindexer_"
     plugin_order = 100
     auth_level = 1
